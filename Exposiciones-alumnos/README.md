@@ -22,5 +22,6 @@ Presentaciones que los equipos de la asignatura Tecnología y Estructura de Orde
     <tr><td>12</td><td>Set de instrucciones Intel</td><td>Set de instrucciones Intel</td><td>Javier Quisphe, Alex Salinas, Carlos Proaño, Michael Crespo</td><td><a href="12%20-%20Set%20de%20instrucciones%20Intel.pdf">12 - Set de instrucciones Intel.pdf</a></td></tr>
     <tr><td>13</td><td>Arquitectura RISC</td><td>Arquitectura de procesadores RISC</td><td>Daniel Godefroy, Darwin Madrid</td><td><a href="13%20-%20Arquitectura%20RISC.pdf">13 - Arquitectura RISC.pdf</a></td></tr>
     <tr><td>14</td><td>Set de instrucciones ARM</td><td>Set de instrucciones ARM</td><td>Diego García, César Gómez, Aimar Gutiérrez</td><td><a href="14%20-%20Set%20de%20instrucciones%20ARM.pdf">14 - Set de instrucciones ARM.pdf</a></td></tr>
+    <tr><td>15</td><td>Hardware de entrada/salida y periféricos</td><td>Hardware de entrada/salida y periféricos</td><td>Héctor López, Víctor Arenas, Alexander Baban</td><td><a href="15%20-%20Hardware%20de%20entrada-salida%20y%20perif%C3%A9ricos.pdf">15 - Hardware de entrada-salida y periféricos.pdf</a></td></tr>
   </tbody>
 </table>
