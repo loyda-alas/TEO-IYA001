@@ -27,5 +27,6 @@ Presentaciones que los equipos de la asignatura Tecnología y Estructura de Orde
     <tr><td>17</td><td>Buses paralelo PCI y PCI Express</td><td>Buses paralelo PCI y PCI Express</td><td>Juan Castanedo, José Antonio Martín Pellón</td><td><a href="17%20-%20Buses%20paralelo%20PCI%20y%20PCI%20Express.pdf">Buses paralelo PCI y PCI Express.pdf</a></td></tr>
     <tr><td>18</td><td>Interfaces internas y externas</td><td>Interfaces Internas y Externas</td><td>Rubén Cuevas, Daniel Celis</td><td><a href="18%20-%20Interfaces%20internas%20y%20externas.pdf">Interfaces internas y externas.pdf</a></td></tr>
     <tr><td>19</td><td>Tipos de sistemas de cómputo</td><td>Tipos de sistemas de cómputo</td><td>José Luis Arias, Lucianne García</td><td><a href="19%20-%20Tipos%20de%20sistemas%20de%20c%C3%B3mputo.pdf">Tipos de sistemas de cómputo.pdf</a></td></tr>
+    <tr><td>20</td><td>Parámetros técnicos de componentes comerciales</td><td></td><td></td><td></td></tr>
   </tbody>
 </table>
