@@ -2,7 +2,7 @@
 
 **Lectura en el contenido completo:** [Capítulo 19 — Tipos de sistemas de cómputo](../Contenido%20completo/Cap%C3%ADtulo%2019%20-%20Tipos%20de%20sistemas%20de%20c%C3%B3mputo.md) · [Capítulo 20 — Parámetros técnicos de componentes comerciales](../Contenido%20completo/Cap%C3%ADtulo%2020%20-%20Par%C3%A1metros%20t%C3%A9cnicos%20de%20componentes%20comerciales.md)
 
-**Exposiciones de alumnos:** [Grupo 19 · Tipos de sistemas de cómputo (PDF)](../Exposiciones-alumnos/19%20-%20Tipos%20de%20sistemas%20de%20c%C3%B3mputo.pdf) · [Todas las exposiciones](../Exposiciones-alumnos/README.md)
+**Exposiciones de alumnos:** [Grupo 19 · Tipos de sistemas de cómputo (PDF)](../Exposiciones-alumnos/19%20-%20Tipos%20de%20sistemas%20de%20c%C3%B3mputo.pdf) · [Grupo 20 · Parámetros técnicos de componentes comerciales (PDF)](../Exposiciones-alumnos/20%20-%20Par%C3%A1metros%20t%C3%A9cnicos%20de%20componentes%20comerciales.pdf) · [Todas las exposiciones](../Exposiciones-alumnos/README.md)
 
 PDF de la presentación: [Tema 19 y 20.pdf](Tema%2019%20y%2020.pdf)
 
